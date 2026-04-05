@@ -1,0 +1,7 @@
+company_name,sector,description,headquarters,current_arr,prior_arr,ebitda,cash_balance,monthly_burn,content_library_size,countries_operating,subscription_model,api_integrations
+ContentAI,AI/ML,AI-powered video recommendation and personalization engine for streaming platforms,San Francisco CA,12000000,8275860,1200000,18000000,400000,0,15,yes,yes
+StreamEdge,Infrastructure,CDN and video delivery optimization platform reducing buffering and improving stream quality,Austin TX,8000000,6153846,640000,12000000,280000,0,8,no,yes
+CreatorHub,Creator Economy,End-to-end creator monetization platform with subscription tools and audience analytics,Los Angeles CA,20000000,12500000,2800000,25000000,350000,50000,12,yes,yes
+NichePlay,Sports Streaming,Niche sports streaming service focused on regional and amateur sports content,Chicago IL,3000000,2678571,150000,5000000,200000,5000,3,yes,no
+BurnFast,Gaming,Interactive gaming and live streaming platform with high user engagement,New York NY,5000000,2777778,−800000,8000000,600000,0,5,yes,yes
+DataAudience,Analytics,Audience data and analytics platform for media companies measuring viewer behavior,Seattle WA,15000000,11111111,1950000,20000000,300000,0,20,no,yes
